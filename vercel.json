@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/:path",
-      "destination": "https://googleapis.com/"
+      "source": "/(.*)",
+      "destination": "/api/proxy"
     }
   ]
 }
