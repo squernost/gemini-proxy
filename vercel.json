@@ -1,8 +1,12 @@
 {
   "rewrites": [
     {
+      "source": "/api/tavily",
+      "destination": "/api/tavily.js"
+    },
+    {
       "source": "/(.*)",
-      "destination": "/api/proxy"
+      "destination": "/api/index.js"
     }
   ]
 }
