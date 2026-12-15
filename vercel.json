@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/tavily", "destination": "/api/tavily" }
+    { "source": "/(.*)", "destination": "/api/index.js" }
   ]
 }
