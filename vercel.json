@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/tavily",
-      "destination": "/api/tavily.js"
+      "destination": "/api/tavily"
     },
     {
       "source": "/(.*)",
